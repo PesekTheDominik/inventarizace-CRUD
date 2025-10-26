@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inventarizace", "Inventarizace\Inventarizace.csproj", "{8B94D59B-AAEC-423E-B07B-F8D2E51DFB49}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B94D59B-AAEC-423E-B07B-F8D2E51DFB49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B94D59B-AAEC-423E-B07B-F8D2E51DFB49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B94D59B-AAEC-423E-B07B-F8D2E51DFB49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B94D59B-AAEC-423E-B07B-F8D2E51DFB49}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD09985C-7A1E-4180-8CC7-FBA1DB629F73}
+	EndGlobalSection
+EndGlobal

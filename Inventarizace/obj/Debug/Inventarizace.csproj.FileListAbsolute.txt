@@ -1,0 +1,7 @@
+C:\Users\pesivec\source\repos\Inventarizace\Inventarizace\bin\Debug\Inventarizace.exe.config
+C:\Users\pesivec\source\repos\Inventarizace\Inventarizace\bin\Debug\Inventarizace.exe
+C:\Users\pesivec\source\repos\Inventarizace\Inventarizace\bin\Debug\Inventarizace.pdb
+C:\Users\pesivec\source\repos\Inventarizace\Inventarizace\obj\Debug\Inventarizace.csproj.AssemblyReference.cache
+C:\Users\pesivec\source\repos\Inventarizace\Inventarizace\obj\Debug\Inventarizace.csproj.CoreCompileInputs.cache
+C:\Users\pesivec\source\repos\Inventarizace\Inventarizace\obj\Debug\Inventarizace.exe
+C:\Users\pesivec\source\repos\Inventarizace\Inventarizace\obj\Debug\Inventarizace.pdb

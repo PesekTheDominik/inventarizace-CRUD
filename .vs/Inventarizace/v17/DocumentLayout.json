@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pesivec\\source\\repos\\Inventarizace\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B94D59B-AAEC-423E-B07B-F8D2E51DFB49}|Inventarizace\\Inventarizace.csproj|c:\\users\\pesivec\\source\\repos\\inventarizace\\inventarizace\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B94D59B-AAEC-423E-B07B-F8D2E51DFB49}|Inventarizace\\Inventarizace.csproj|solutionrelative:inventarizace\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B94D59B-AAEC-423E-B07B-F8D2E51DFB49}|Inventarizace\\Inventarizace.csproj|C:\\Users\\pesivec\\source\\repos\\Inventarizace\\inventarizace\\majetek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B94D59B-AAEC-423E-B07B-F8D2E51DFB49}|Inventarizace\\Inventarizace.csproj|solutionrelative:inventarizace\\majetek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Majetek.cs",
+              "DocumentMoniker": "C:\\Users\\pesivec\\source\\repos\\Inventarizace\\Inventarizace\\Majetek.cs",
+              "RelativeDocumentMoniker": "Inventarizace\\Majetek.cs",
+              "ToolTip": "C:\\Users\\pesivec\\source\\repos\\Inventarizace\\Inventarizace\\Majetek.cs",
+              "RelativeToolTip": "Inventarizace\\Majetek.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T08:46:32.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pesivec\\source\\repos\\Inventarizace\\Inventarizace\\Program.cs",
+              "RelativeDocumentMoniker": "Inventarizace\\Program.cs",
+              "ToolTip": "C:\\Users\\pesivec\\source\\repos\\Inventarizace\\Inventarizace\\Program.cs",
+              "RelativeToolTip": "Inventarizace\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T08:30:20.681Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
